@@ -570,12 +570,28 @@ video {
   bottom: -110px;
 }
 
+.-left-25{
+  left: -100px;
+}
+
+.-right-24{
+  right: -96px;
+}
+
 .-top-27\.5{
   top: -110px;
 }
 
 .right-0{
   right: 0px;
+}
+
+.top-47\.5{
+  top: 190px;
+}
+
+.top-82{
+  top: 328px;
 }
 
 .-z-1{
@@ -586,12 +602,24 @@ video {
   z-index: 3;
 }
 
+.order-1{
+  order: 1;
+}
+
+.order-2{
+  order: 2;
+}
+
 .mt-8{
   margin-top: 2rem;
 }
 
 .flex{
   display: flex;
+}
+
+.h-180{
+  height: 720px;
 }
 
 .h-36\.25{
@@ -602,6 +630,10 @@ video {
   height: 190px;
 }
 
+.h-67\.5{
+  height: 270px;
+}
+
 .h-73\.75{
   height: 295px;
 }
@@ -610,16 +642,16 @@ video {
   height: 100%;
 }
 
-.h-67\.5{
-  height: 270px;
-}
-
 .w-47\.5{
   width: 190px;
 }
 
 .w-full{
   width: 100%;
+}
+
+.list-disc{
+  list-style-type: disc;
 }
 
 .flex-wrap{
@@ -691,9 +723,34 @@ video {
   padding-right: 1.75rem;
 }
 
+.py-18{
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
 .py-3\.75{
   padding-top: 15px;
   padding-bottom: 15px;
+}
+
+.pb-45{
+  padding-bottom: 180px;
+}
+
+.pl-6\.75{
+  padding-left: 27px;
+}
+
+.pt-1{
+  padding-top: 0.25rem;
+}
+
+.pt-12{
+  padding-top: 3rem;
+}
+
+.pt-25{
+  padding-top: 100px;
 }
 
 .pt-30{
@@ -708,9 +765,53 @@ video {
   padding-top: 2rem;
 }
 
+.pt-10{
+  padding-top: 2.5rem;
+}
+
+.pt-9{
+  padding-top: 2.25rem;
+}
+
+.text-center{
+  text-align: center;
+}
+
+.font-roboto{
+  font-family: Roboto, sans-serif;
+}
+
+.text-3xxl{
+  font-size: 32px;
+}
+
+.text-5xl{
+  font-size: 3rem;
+  line-height: 1;
+}
+
 .text-base{
   font-size: 1rem;
   line-height: 1.5rem;
+}
+
+.text-xl{
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.text-3xl{
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.text-2xl{
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.font-bold{
+  font-weight: 700;
 }
 
 .font-medium{
@@ -719,6 +820,10 @@ video {
 
 .font-normal{
   font-weight: 400;
+}
+
+.uppercase{
+  text-transform: uppercase;
 }
 
 .tracking-wide{
@@ -1140,6 +1245,10 @@ button[disabled="disabled"]:focus {
     height: 320px;
   }
 
+  .sm\:h-86\.25{
+    height: 345px;
+  }
+
   .sm\:w-107\.5{
     width: 430px;
   }
@@ -1155,6 +1264,11 @@ button[disabled="disabled"]:focus {
   .sm\:px-15{
     padding-left: 60px;
     padding-right: 60px;
+  }
+
+  .sm\:text-5xl{
+    font-size: 3rem;
+    line-height: 1;
   }
 }
 
@@ -1181,6 +1295,10 @@ button[disabled="disabled"]:focus {
 
   .md\:w-66\.25{
     width: 265px;
+  }
+
+  .md\:text-3xxl{
+    font-size: 32px;
   }
 }
 
@@ -1216,9 +1334,26 @@ button[disabled="disabled"]:focus {
   .lg\:w-78\.75{
     width: 315px;
   }
+
+  .lg\:py-25{
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
 }
 
 @media (min-width: 1280px){
+  .xl\:top-51\.25{
+    top: 205px;
+  }
+
+  .xl\:order-1{
+    order: 1;
+  }
+
+  .xl\:order-2{
+    order: 2;
+  }
+
   .xl\:h-48\.25{
     height: 193px;
   }
@@ -1254,9 +1389,18 @@ button[disabled="disabled"]:focus {
   .xl\:flex-nowrap{
     flex-wrap: nowrap;
   }
+
+  .xl\:py-30{
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
 }
 
 @media (min-width: 1536px){
+  .\32xl\:top-86\.25{
+    top: 345px;
+  }
+
   .\32xl\:h-125{
     height: 500px;
   }
