@@ -570,28 +570,12 @@ video {
   bottom: -110px;
 }
 
-.-left-25{
-  left: -100px;
-}
-
-.-right-24{
-  right: -96px;
-}
-
 .-top-27\.5{
   top: -110px;
 }
 
 .right-0{
   right: 0px;
-}
-
-.top-47\.5{
-  top: 190px;
-}
-
-.top-82{
-  top: 328px;
 }
 
 .-z-1{
@@ -616,10 +600,6 @@ video {
 
 .flex{
   display: flex;
-}
-
-.h-180{
-  height: 720px;
 }
 
 .h-36\.25{
@@ -670,12 +650,12 @@ video {
   gap: 60px;
 }
 
-.gap-37\.5{
-  gap: 150px;
-}
-
 .gap-4{
   gap: 1rem;
+}
+
+.gap-40{
+  gap: 160px;
 }
 
 .overflow-hidden{
@@ -684,6 +664,10 @@ video {
 
 .rounded-10{
   border-radius: 40px;
+}
+
+.rounded-5\.75{
+  border-radius: 23px;
 }
 
 .rounded-6{
@@ -749,6 +733,10 @@ video {
   padding-top: 3rem;
 }
 
+.pt-20{
+  padding-top: 5rem;
+}
+
 .pt-25{
   padding-top: 100px;
 }
@@ -757,16 +745,8 @@ video {
   padding-top: 120px;
 }
 
-.pt-45{
-  padding-top: 180px;
-}
-
 .pt-8{
   padding-top: 2rem;
-}
-
-.pt-10{
-  padding-top: 2.5rem;
 }
 
 .pt-9{
@@ -781,13 +761,14 @@ video {
   font-family: Roboto, sans-serif;
 }
 
-.text-3xxl{
-  font-size: 32px;
+.text-2xl{
+  font-size: 1.5rem;
+  line-height: 2rem;
 }
 
-.text-5xl{
-  font-size: 3rem;
-  line-height: 1;
+.text-3xl{
+  font-size: 1.875rem;
+  line-height: 2.25rem;
 }
 
 .text-base{
@@ -798,16 +779,6 @@ video {
 .text-xl{
   font-size: 1.25rem;
   line-height: 1.75rem;
-}
-
-.text-3xl{
-  font-size: 1.875rem;
-  line-height: 2.25rem;
-}
-
-.text-2xl{
-  font-size: 1.5rem;
-  line-height: 2rem;
 }
 
 .font-bold{
@@ -1113,14 +1084,34 @@ button[disabled="disabled"]:focus {
   top: 0px;
 }
 
+.before\:top-275::before{
+  content: var(--tw-content);
+  top: 1100px;
+}
+
+.before\:-z-10::before{
+  content: var(--tw-content);
+  z-index: -10;
+}
+
 .before\:z-0::before{
   content: var(--tw-content);
   z-index: 0;
 }
 
+.before\:h-172\.5::before{
+  content: var(--tw-content);
+  height: 690px;
+}
+
 .before\:h-full::before{
   content: var(--tw-content);
   height: 100%;
+}
+
+.before\:w-150::before{
+  content: var(--tw-content);
+  width: 600px;
 }
 
 .before\:w-full::before{
@@ -1136,6 +1127,17 @@ button[disabled="disabled"]:focus {
 .before\:rounded-5\.75::before{
   content: var(--tw-content);
   border-radius: 23px;
+}
+
+.before\:rounded-full::before{
+  content: var(--tw-content);
+  border-radius: 9999px;
+}
+
+.before\:bg-thameThreeSecondary::before{
+  content: var(--tw-content);
+  --tw-bg-opacity: 1;
+  background-color: rgb(213 220 255 / var(--tw-bg-opacity, 1));
 }
 
 .before\:bg-gradient-to-t::before{
@@ -1155,6 +1157,17 @@ button[disabled="disabled"]:focus {
   --tw-gradient-to: transparent var(--tw-gradient-to-position);
 }
 
+.before\:blur-\[1000px\]::before{
+  content: var(--tw-content);
+  --tw-blur: blur(1000px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.before\:filter::before{
+  content: var(--tw-content);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
 .before\:content-\[\'\'\]::before{
   --tw-content: '';
   content: var(--tw-content);
@@ -1165,9 +1178,19 @@ button[disabled="disabled"]:focus {
   position: absolute;
 }
 
+.after\:bottom-295::after{
+  content: var(--tw-content);
+  bottom: 1180px;
+}
+
 .after\:left-0::after{
   content: var(--tw-content);
   left: 0px;
+}
+
+.after\:right-0::after{
+  content: var(--tw-content);
+  right: 0px;
 }
 
 .after\:top-0::after{
@@ -1180,9 +1203,24 @@ button[disabled="disabled"]:focus {
   z-index: -1;
 }
 
+.after\:-z-10::after{
+  content: var(--tw-content);
+  z-index: -10;
+}
+
+.after\:z-10::after{
+  content: var(--tw-content);
+  z-index: 10;
+}
+
 .after\:h-0::after{
   content: var(--tw-content);
   height: 0px;
+}
+
+.after\:h-198\.75::after{
+  content: var(--tw-content);
+  height: 795px;
 }
 
 .after\:h-full::after{
@@ -1190,9 +1228,19 @@ button[disabled="disabled"]:focus {
   height: 100%;
 }
 
+.after\:w-150::after{
+  content: var(--tw-content);
+  width: 600px;
+}
+
 .after\:w-full::after{
   content: var(--tw-content);
   width: 100%;
+}
+
+.after\:rounded-3xl::after{
+  content: var(--tw-content);
+  border-radius: 1.5rem;
 }
 
 .after\:rounded-4\.5::after{
@@ -1203,6 +1251,17 @@ button[disabled="disabled"]:focus {
 .after\:rounded-5\.75::after{
   content: var(--tw-content);
   border-radius: 23px;
+}
+
+.after\:rounded-full::after{
+  content: var(--tw-content);
+  border-radius: 9999px;
+}
+
+.after\:bg-thameThreelightYellow::after{
+  content: var(--tw-content);
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 229 216 / var(--tw-bg-opacity, 1));
 }
 
 .after\:bg-gradient-to-b::after{
@@ -1217,6 +1276,18 @@ button[disabled="disabled"]:focus {
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 
+.after\:from-transparent::after{
+  content: var(--tw-content);
+  --tw-gradient-from: transparent var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(0 0 0 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.after\:to-blueprimary-tp::after{
+  content: var(--tw-content);
+  --tw-gradient-to: #0A1F44C2 var(--tw-gradient-to-position);
+}
+
 .after\:to-transparent::after{
   content: var(--tw-content);
   --tw-gradient-to: transparent var(--tw-gradient-to-position);
@@ -1225,6 +1296,23 @@ button[disabled="disabled"]:focus {
 .after\:opacity-25::after{
   content: var(--tw-content);
   opacity: 0.25;
+}
+
+.after\:blur-\[\]::after{
+  content: var(--tw-content);
+  --tw-blur:  ;
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.after\:blur-\[1000px\]::after{
+  content: var(--tw-content);
+  --tw-blur: blur(1000px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.after\:filter::after{
+  content: var(--tw-content);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
 .after\:content-\[\'\'\]::after{
@@ -1257,10 +1345,6 @@ button[disabled="disabled"]:focus {
     width: 240px;
   }
 
-  .sm\:gap-23\.75{
-    gap: 95px;
-  }
-
   .sm\:px-15{
     padding-left: 60px;
     padding-right: 60px;
@@ -1269,6 +1353,16 @@ button[disabled="disabled"]:focus {
   .sm\:text-5xl{
     font-size: 3rem;
     line-height: 1;
+  }
+
+  .sm\:before\:top-258\.75::before{
+    content: var(--tw-content);
+    top: 1035px;
+  }
+
+  .sm\:after\:bottom-248\.75::after{
+    content: var(--tw-content);
+    bottom: 995px;
   }
 }
 
@@ -1339,13 +1433,23 @@ button[disabled="disabled"]:focus {
     padding-top: 100px;
     padding-bottom: 100px;
   }
+
+  .lg\:pt-25{
+    padding-top: 100px;
+  }
+
+  .lg\:before\:top-295::before{
+    content: var(--tw-content);
+    top: 1180px;
+  }
+
+  .lg\:after\:bottom-295::after{
+    content: var(--tw-content);
+    bottom: 1180px;
+  }
 }
 
 @media (min-width: 1280px){
-  .xl\:top-51\.25{
-    top: 205px;
-  }
-
   .xl\:order-1{
     order: 1;
   }
@@ -1390,17 +1494,31 @@ button[disabled="disabled"]:focus {
     flex-wrap: nowrap;
   }
 
+  .xl\:gap-23\.75{
+    gap: 95px;
+  }
+
   .xl\:py-30{
     padding-top: 120px;
     padding-bottom: 120px;
   }
+
+  .xl\:pt-45{
+    padding-top: 180px;
+  }
+
+  .xl\:before\:top-161\.25::before{
+    content: var(--tw-content);
+    top: 645px;
+  }
+
+  .xl\:after\:bottom-83\.75::after{
+    content: var(--tw-content);
+    bottom: 335px;
+  }
 }
 
 @media (min-width: 1536px){
-  .\32xl\:top-86\.25{
-    top: 345px;
-  }
-
   .\32xl\:h-125{
     height: 500px;
   }
@@ -1436,5 +1554,25 @@ button[disabled="disabled"]:focus {
   .\32xl\:px-24{
     padding-left: 96px;
     padding-right: 96px;
+  }
+
+  .\32xl\:before\:top-189\.5::before{
+    content: var(--tw-content);
+    top: 758px;
+  }
+
+  .\32xl\:before\:h-225::before{
+    content: var(--tw-content);
+    height: 900px;
+  }
+
+  .\32xl\:after\:bottom-131\.25::after{
+    content: var(--tw-content);
+    bottom: 525px;
+  }
+
+  .\32xl\:after\:h-225::after{
+    content: var(--tw-content);
+    height: 900px;
   }
 }
