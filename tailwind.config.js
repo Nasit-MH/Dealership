@@ -76,6 +76,7 @@ export default {
             fontSize: {
                 'xxs': '10px',
                 '3xxl': '32px',
+                '20': '80px',
             },
             fontFamily:{
                 roboto: ['Roboto', 'sans-serif'],
