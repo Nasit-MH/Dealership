@@ -123,14 +123,17 @@
         <!-- title sec End -->
 
         <!-- body-info sec start -->
-        <div class="flex justify-between items-start ">
+        <div class="flex justify-between items-start gap-16 pt-[64px]">
             <!-- left sec -->
-            <div class="w-3/5">
+            <div class="w-[1006.36px]">
+
+            
+
 
             </div>
 
             <!-- right sec -->
-            <div cl>
+            <div class="">
 
             </div>
 
@@ -139,6 +142,28 @@
 
     </div>
     <!-- body sec End -->
+
+
+
+    <!-- Initialize Swiper -->
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 10,
+      slidesPerView: 4,
+      freeMode: true,
+      watchSlidesProgress: true,
+    });
+    var swiper2 = new Swiper(".mySwiper2", {
+      spaceBetween: 10,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      thumbs: {
+        swiper: swiper,
+      },
+    });
+    </script>
 
 </body>
 </html>
