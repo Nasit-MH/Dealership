@@ -734,7 +734,7 @@ video {
 }
 
 .pt-20{
-  padding-top: 5rem;
+  padding-top: 80px;
 }
 
 .pt-25{
@@ -1074,6 +1074,11 @@ button[disabled="disabled"]:focus {
   bottom: -14px;
 }
 
+.before\:bottom-20::before{
+  content: var(--tw-content);
+  bottom: 80px;
+}
+
 .before\:left-0::before{
   content: var(--tw-content);
   left: 0px;
@@ -1102,6 +1107,11 @@ button[disabled="disabled"]:focus {
 .before\:h-172\.5::before{
   content: var(--tw-content);
   height: 690px;
+}
+
+.before\:h-217\.5::before{
+  content: var(--tw-content);
+  height: 870px;
 }
 
 .before\:h-full::before{
@@ -1163,6 +1173,12 @@ button[disabled="disabled"]:focus {
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
+.before\:blur-\[3000px\]::before{
+  content: var(--tw-content);
+  --tw-blur: blur(3000px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
 .before\:filter::before{
   content: var(--tw-content);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
@@ -1196,6 +1212,11 @@ button[disabled="disabled"]:focus {
 .after\:top-0::after{
   content: var(--tw-content);
   top: 0px;
+}
+
+.after\:top-66\.25::after{
+  content: var(--tw-content);
+  top: 265px;
 }
 
 .after\:-z-1::after{
@@ -1298,15 +1319,15 @@ button[disabled="disabled"]:focus {
   opacity: 0.25;
 }
 
-.after\:blur-\[\]::after{
-  content: var(--tw-content);
-  --tw-blur:  ;
-  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
-}
-
 .after\:blur-\[1000px\]::after{
   content: var(--tw-content);
   --tw-blur: blur(1000px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.after\:blur-\[3000px\]::after{
+  content: var(--tw-content);
+  --tw-blur: blur(3000px);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
@@ -1364,6 +1385,11 @@ button[disabled="disabled"]:focus {
     content: var(--tw-content);
     bottom: 995px;
   }
+
+  .sm\:after\:top-65::after{
+    content: var(--tw-content);
+    top: 260px;
+  }
 }
 
 @media (min-width: 768px){
@@ -1393,6 +1419,16 @@ button[disabled="disabled"]:focus {
 
   .md\:text-3xxl{
     font-size: 32px;
+  }
+
+  .md\:before\:w-150::before{
+    content: var(--tw-content);
+    width: 600px;
+  }
+
+  .md\:after\:w-150::after{
+    content: var(--tw-content);
+    width: 600px;
   }
 }
 
@@ -1443,9 +1479,19 @@ button[disabled="disabled"]:focus {
     top: 1180px;
   }
 
+  .lg\:before\:w-200::before{
+    content: var(--tw-content);
+    width: 800px;
+  }
+
   .lg\:after\:bottom-295::after{
     content: var(--tw-content);
     bottom: 1180px;
+  }
+
+  .lg\:after\:w-200::after{
+    content: var(--tw-content);
+    width: 800px;
   }
 }
 
@@ -1507,6 +1553,11 @@ button[disabled="disabled"]:focus {
     padding-top: 180px;
   }
 
+  .xl\:before\:bottom-12\.5::before{
+    content: var(--tw-content);
+    bottom: 50px;
+  }
+
   .xl\:before\:top-161\.25::before{
     content: var(--tw-content);
     top: 645px;
@@ -1515,6 +1566,11 @@ button[disabled="disabled"]:focus {
   .xl\:after\:bottom-83\.75::after{
     content: var(--tw-content);
     bottom: 335px;
+  }
+
+  .xl\:after\:top-70::after{
+    content: var(--tw-content);
+    top: 280px;
   }
 }
 
@@ -1556,6 +1612,11 @@ button[disabled="disabled"]:focus {
     padding-right: 96px;
   }
 
+  .\32xl\:before\:bottom-15::before{
+    content: var(--tw-content);
+    bottom: 60px;
+  }
+
   .\32xl\:before\:top-189\.5::before{
     content: var(--tw-content);
     top: 758px;
@@ -1569,6 +1630,11 @@ button[disabled="disabled"]:focus {
   .\32xl\:after\:bottom-131\.25::after{
     content: var(--tw-content);
     bottom: 525px;
+  }
+
+  .\32xl\:after\:top-77\.5::after{
+    content: var(--tw-content);
+    top: 310px;
   }
 
   .\32xl\:after\:h-225::after{
