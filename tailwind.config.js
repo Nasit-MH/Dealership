@@ -222,6 +222,7 @@ export default {
                 'dropdown': '0px 0px 8px 0px #10101040',
                 'flush': '0px 0px 16px 0px #008BC733',
                 'kanbanItemList': '0px 0px 24px 0px #33333340',
+                'grapshadow': '0px 0px 8px 4px #00000014',
             },
             borderWidth: {
               '5': '20px',
